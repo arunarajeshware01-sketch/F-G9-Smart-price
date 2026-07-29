@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PriceSmart — Find Lowest Prices Across Stores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search for mobiles, laptops, headphones..." />
+    <button id="search-btn">Search</button>
+  </div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<section class="hero">
+  <span class="eyebrow">✓ Live comparison across 3 stores</span>
+  <h1>Find the <span class="accent-underline">lowest price</span><br/>before you buy</h1>
+  <p>Pick a category or search for a product to compare Amazon, Flipkart and Croma
+     side by side, see 30 days of price history, and set a price-drop alert.</p>
+
+  <div class="hero-stats">
+    <div class="stat"><b>48</b><span>Products tracked</span></div>
+    <div class="stat"><b>3</b><span>Stores compared</span></div>
+    <div class="stat"><b>30-day</b><span>Price history</span></div>
+    <div class="stat"><b>6</b><span>Categories</span></div>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <button type="button" class="trust-item" data-feature="comparison"><span class="icon">⇄</span> Side-by-side price comparison</button>
+  <button type="button" class="trust-item" data-feature="history"><span class="icon">📈</span> 30-day price history graphs</button>
+  <button type="button" class="trust-item" data-feature="alerts"><span class="icon">🔔</span> Price-drop alerts</button>
+  <button type="button" class="trust-item" data-feature="wishlist"><span class="icon">♡</span> Personal wishlist</button>
+</div>
+
+<div class="section-head">
+  <div>
+    <h2>Browse by category</h2>
+    <p>Pick a category, or search above — products only appear once you look for them.</p>
+  </div>
+</div>
+
+<div id="category-grid" class="category-grid">
+  <div class="loading">Loading categories...</div>
+</div>
+
+<div class="recent-strip" id="recent-strip">
+  <div class="section-head" style="padding-top:32px;">
+    <div>
+      <h2>Recently viewed</h2>
+      <p>Products you've opened this session.</p>
+    </div>
+  </div>
+  <div class="recent-scroll" id="recent-scroll"></div>
+</div>
+
+<div class="search-prompt" id="search-prompt">
+  <div class="icon-circle">🔍</div>
+  Search for a product above, or tap a category to see what's inside.
+</div>
+
+<section id="results-section">
+  <div class="results-heading">
+    <h2 id="results-title">Results</h2>
+    <span class="clear-search" id="clear-search">Clear &times;</span>
+  </div>
+
+  <div class="chips" id="category-chips">
+    <div class="chip active" data-category="All">All</div>
+    <div class="chip" data-category="Mobiles">Mobiles</div>
+    <div class="chip" data-category="Laptops">Laptops</div>
+    <div class="chip" data-category="Headphones">Headphones</div>
+    <div class="chip" data-category="Smartwatch">Smartwatch</div>
+    <div class="chip" data-category="Tablets">Tablets</div>
+    <div class="chip" data-category="Speakers">Speakers</div>
+  </div>
+
+  <div id="product-grid" class="product-grid"></div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

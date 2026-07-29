@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div></div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-brand">
+    <div class="logo" style="font-size:1.4rem;"><span class="mark">P</span>Price<span style="color:#93c5fd;">Smart</span></div>
+    <h2>Welcome back — pick up where you left off.</h2>
+    <p>Log in to see your wishlist, tracked price alerts, and pick up product comparisons right where you left off.</p>
+    <ul>
+      <li><span class="dot">⇄</span> Compare Amazon, Flipkart &amp; Croma instantly</li>
+      <li><span class="dot">📈</span> 30-day price history on every product</li>
+      <li><span class="dot">🔔</span> Get notified when prices drop</li>
+    </ul>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-wrap">
+      <h2>Login</h2>
+      <div class="subtitle">Enter your details to access your account.</div>
+      <div class="auth-error" id="auth-error"></div>
+      <label>Email</label>
+      <input type="email" id="email" placeholder="you@email.com" />
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+      <button class="btn btn-primary btn-block btn-lg" id="login-btn">Login</button>
+      <div class="auth-switch">Don't have an account? <a href="register.html">Register</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

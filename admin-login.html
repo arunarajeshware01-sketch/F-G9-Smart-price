@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin Login — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div></div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-brand" style="background: linear-gradient(160deg, #1f2937, #0f172a 120%);">
+    <div class="logo" style="font-size:1.4rem;"><span class="mark">P</span>Price<span style="color:#93c5fd;">Smart</span></div>
+    <h2>Admin access only.</h2>
+    <p>This login is restricted to the site administrator account. If you're a regular
+       user looking to browse, compare prices, or manage your wishlist, use the normal
+       login page instead.</p>
+    <ul>
+      <li><span class="dot">🛠️</span> Add, edit, and remove products</li>
+      <li><span class="dot">🔒</span> Restricted to one authorized account</li>
+    </ul>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-wrap">
+      <h2>Admin Login</h2>
+      <div class="subtitle">Not an admin? <a href="login.html">Go to regular login</a>.</div>
+      <div class="auth-error" id="auth-error"></div>
+      <label>Email</label>
+      <input type="email" id="email" placeholder="admin email" />
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+      <button class="btn btn-primary btn-block btn-lg" id="admin-login-btn">Login as Admin</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script>
+document.getElementById("admin-login-btn").addEventListener("click", async () => {
+  const errorBox = document.getElementById("auth-error");
+  errorBox.textContent = "";
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  try {
+    const data = await apiPost("login.php", { email, password });
+
+    if (!data.user.is_admin) {
+      // Correct password, but not the admin account — don't leave them signed in
+      // via the admin form, and don't hint at whether the password was even right.
+      await apiPost("logout.php", {});
+      errorBox.textContent = "This account does not have admin access.";
+      return;
+    }
+
+    setCurrentUser(data.user);
+    window.location.href = "admin.html";
+  } catch (e) {
+    errorBox.textContent = e.message;
+  }
+});
+</script>
+</body>
+</html>

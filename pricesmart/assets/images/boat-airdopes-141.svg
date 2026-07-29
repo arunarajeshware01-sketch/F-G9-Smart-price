@@ -1,0 +1,18 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.14"/>
+  </filter>
+  </defs>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <ellipse cx="200" cy="318" rx="95" ry="12" fill="#000000" opacity="0.08"/>
+  <path d="M112 215 V182 A88 88 0 0 1 288 182 V215" fill="none" stroke="#f59e0b" stroke-width="14" stroke-linecap="round" filter="url(#shadow)"/>
+  <g filter="url(#shadow)">
+    <rect x="82" y="204" width="52" height="92" rx="24" fill="url(#cup)"/>
+    <rect x="266" y="204" width="52" height="92" rx="24" fill="url(#cup)"/>
+  </g>
+  <rect x="94" y="222" width="28" height="56" rx="14" fill="#4a3010"/>
+  <rect x="278" y="222" width="28" height="56" rx="14" fill="#4a3010"/>
+  <circle cx="100" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="108" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="116" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="100" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="108" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="116" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="100" cy="242" r="1.6" fill="#000000" opacity="0.15"/><circle cx="108" cy="242" r="1.6" fill="#000000" opacity="0.15"/><circle cx="116" cy="242" r="1.6" fill="#000000" opacity="0.15"/><circle cx="262" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="270" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="278" cy="222" r="1.6" fill="#000000" opacity="0.15"/><circle cx="262" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="270" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="278" cy="232" r="1.6" fill="#000000" opacity="0.15"/><circle cx="262" cy="242" r="1.6" fill="#000000" opacity="0.15"/><circle cx="270" cy="242" r="1.6" fill="#000000" opacity="0.15"/><circle cx="278" cy="242" r="1.6" fill="#000000" opacity="0.15"/>
+</svg>

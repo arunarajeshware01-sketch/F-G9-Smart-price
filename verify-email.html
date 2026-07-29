@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Verify Email — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div></div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<div class="auth-form-wrap" style="min-height:calc(100vh - 66px);">
+  <div class="auth-wrap" style="text-align:center;">
+    <div class="icon-circle" style="margin:0 auto 16px;">✉️</div>
+    <h2 id="verify-title">Verifying your email...</h2>
+    <p class="subtitle" id="verify-message">Please wait a moment.</p>
+    <a href="login.html" class="btn btn-primary btn-lg" id="verify-login-btn" style="display:none;">Go to Login</a>
+  </div>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script>
+(async function verify() {
+  const token = new URLSearchParams(window.location.search).get("token");
+  const title = document.getElementById("verify-title");
+  const message = document.getElementById("verify-message");
+  const loginBtn = document.getElementById("verify-login-btn");
+
+  if (!token) {
+    title.textContent = "Invalid link";
+    message.textContent = "This verification link is missing a token.";
+    loginBtn.style.display = "inline-block";
+    return;
+  }
+
+  try {
+    const data = await apiPost("verify_email.php", { token });
+    title.textContent = "Email verified!";
+    message.textContent = data.message;
+  } catch (err) {
+    title.textContent = "Verification failed";
+    message.textContent = err.message;
+  }
+  loginBtn.style.display = "inline-block";
+})();
+</script>
+</body>
+</html>

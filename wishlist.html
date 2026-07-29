@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Wishlist — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search for mobiles, laptops, headphones..." />
+    <button id="search-btn">Search</button>
+  </div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<div class="wishlist-page">
+  <h2>My Wishlist</h2>
+  <div id="wishlist-root"><div class="loading">Loading...</div></div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/wishlist.js"></script>
+</body>
+</html>

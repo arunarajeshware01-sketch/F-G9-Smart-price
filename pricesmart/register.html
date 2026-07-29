@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Register — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div></div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-brand">
+    <div class="logo" style="font-size:1.4rem;"><span class="mark">P</span>Price<span style="color:#93c5fd;">Smart</span></div>
+    <h2>Create your free account in seconds.</h2>
+    <p>Save products to your wishlist, set price-drop targets, and track history for anything you're planning to buy.</p>
+    <ul>
+      <li><span class="dot">⇄</span> Compare Amazon, Flipkart &amp; Croma instantly</li>
+      <li><span class="dot">📈</span> 30-day price history on every product</li>
+      <li><span class="dot">🔔</span> Get notified when prices drop</li>
+    </ul>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-wrap">
+      <h2>Create Account</h2>
+      <div class="subtitle">It only takes a minute.</div>
+      <div class="auth-error" id="auth-error"></div>
+      <label>Full name</label>
+      <input type="text" id="name" placeholder="Your name" />
+      <label>Email</label>
+      <input type="email" id="email" placeholder="you@email.com" />
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Min. 6 characters" />
+      <button class="btn btn-primary btn-block btn-lg" id="register-btn">Register</button>
+      <div class="auth-switch">Already have an account? <a href="login.html">Login</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

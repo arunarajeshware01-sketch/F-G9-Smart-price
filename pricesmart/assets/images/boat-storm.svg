@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.14"/>
+  </filter>
+  </defs>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <ellipse cx="200" cy="320" rx="72" ry="12" fill="#000000" opacity="0.08"/>
+  <rect x="168" y="40" width="64" height="58" rx="12" fill="#3f2d13"/>
+  <rect x="168" y="302" width="64" height="58" rx="12" fill="#3f2d13"/>
+  <line x1="160" y1="52" x2="240" y2="52" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="60" x2="240" y2="60" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="68" x2="240" y2="68" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="76" x2="240" y2="76" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="84" x2="240" y2="84" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="316" x2="240" y2="316" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="324" x2="240" y2="324" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="332" x2="240" y2="332" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="340" x2="240" y2="340" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/><line x1="160" y1="348" x2="240" y2="348" stroke="#000000" stroke-opacity="0.08" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="122" y="108" width="156" height="184" rx="30" fill="url(#case)"/>
+    <rect x="140" y="126" width="120" height="148" rx="14" fill="#0b1220"/>
+  </g>
+  <circle cx="200" cy="200" r="30" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.35"/>
+  <line x1="200" y1="200" x2="200" y2="182" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="200" y1="200" x2="212" y2="205" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <rect x="278" y="185" width="8" height="20" rx="3" fill="#f59e0b"/>
+</svg>

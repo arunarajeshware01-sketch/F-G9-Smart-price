@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Best Deals — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search for mobiles, laptops, headphones..." />
+    <button id="search-btn">Search</button>
+  </div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<section class="hero" style="padding-bottom:24px;">
+  <span class="eyebrow">🔥 Biggest markdowns right now</span>
+  <h1 style="font-size:2.1rem;">Best <span class="accent-underline">Deals</span> across every category</h1>
+  <p>The 12 products with the steepest discount off their original price, sorted highest first — each with a small bonus perk while stocks last.</p>
+</section>
+
+<div class="section-head" style="padding-top:8px;">
+  <div>
+    <h2>Top discounts</h2>
+    <p>Ranked by discount percentage vs. original price.</p>
+  </div>
+</div>
+
+<div id="deals-grid" class="product-grid">
+  <div class="loading">Loading deals...</div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/deals.js"></script>
+</body>
+</html>

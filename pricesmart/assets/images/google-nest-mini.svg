@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#64748b"/><stop offset="1" stop-color="#334155"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.14"/>
+  </filter>
+  </defs>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <ellipse cx="200" cy="330" rx="90" ry="12" fill="#000000" opacity="0.08"/>
+  <ellipse cx="200" cy="240" rx="95" ry="55" fill="url(#body)" filter="url(#shadow)"/>
+  <ellipse cx="200" cy="215" rx="95" ry="55" fill="url(#body)" filter="url(#shadow)"/>
+  <ellipse cx="200" cy="212" rx="78" ry="42" fill="#0b1220" opacity="0.35"/>
+  <circle cx="200" cy="212" r="10" fill="#4ade80"/>
+  <circle cx="155" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="170" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="185" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="200" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="215" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="230" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="245" cy="190" r="2.6" fill="#000000" opacity="0.12"/><circle cx="155" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="170" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="185" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="200" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="215" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="230" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="245" cy="200" r="2.6" fill="#000000" opacity="0.12"/><circle cx="155" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="170" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="185" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="200" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="215" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="230" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="245" cy="210" r="2.6" fill="#000000" opacity="0.12"/><circle cx="155" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="170" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="185" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="200" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="215" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="230" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="245" cy="220" r="2.6" fill="#000000" opacity="0.12"/><circle cx="155" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="170" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="185" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="200" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="215" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="230" cy="230" r="2.6" fill="#000000" opacity="0.12"/><circle cx="245" cy="230" r="2.6" fill="#000000" opacity="0.12"/>
+</svg>

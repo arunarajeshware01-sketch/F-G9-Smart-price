@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Compare Products — PriceSmart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo"><span class="mark">P</span>Price<span>Smart</span></a>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search for mobiles, laptops, headphones..." />
+    <button id="search-btn">Search</button>
+  </div>
+  <div class="nav-actions">
+    <a href="wishlist.html" class="wishlist-link">Wishlist <span class="wishlist-count" id="wishlist-count">0</span></a>
+    <div id="nav-auth-slot"></div>
+  </div>
+</nav>
+
+<span class="back-btn" onclick="window.location.href='index.html'">&larr; Back to results</span>
+
+<div class="section-head">
+  <div>
+    <h2>Compare Products</h2>
+    <p>Side-by-side specs, ratings, and lowest prices.</p>
+  </div>
+</div>
+
+<div id="compare-root" style="padding: 0 28px 56px;">
+  <div class="loading">Loading comparison...</div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/compare.js"></script>
+</body>
+</html>
